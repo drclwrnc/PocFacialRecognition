@@ -1,0 +1,7 @@
+{
+  "name": "PocFacialRecognition",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
